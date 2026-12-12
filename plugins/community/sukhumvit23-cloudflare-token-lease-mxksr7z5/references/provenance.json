@@ -1,0 +1,19 @@
+{
+  "candidateId": "f1af8794-350f-4a6a-b51d-0d8b70fb040e",
+  "projectId": "c59a3985-3df6-425a-95b1-7ff12e1a2db3",
+  "runId": "3624251f-4b5c-4992-860a-0f2f93e65663",
+  "conversationId": "2ff033a1-9e41-447a-8f5a-87a46a8ee01e",
+  "provenance": {
+    "summary": "Detected from .agents/skills/sukhumvit23-cloudflare-token-lease/SKILL.md after a successful run.",
+    "detectedAt": 1797102737800
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": ".agents/skills/sukhumvit23-cloudflare-token-lease/SKILL.md",
+      "label": ".agents/skills/sukhumvit23-cloudflare-token-lease/SKILL.md",
+      "size": 2604,
+      "copied": true
+    }
+  ]
+}
