@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "sukhumvit23-cloudflare-token-lease-mxksrbtg",
+  "title": "Sukhumvit23 Cloudflare Token Lease",
+  "version": "0.1.0",
+  "description": "--- name: sukhumvit23-cloudflare-token-lease description: Lease and revoke a short-lived account-owned Cloudflare API token for authorized Sukhumvit23 Workers, D1, R2, or zone operations. Use when a Cloudflare deployment",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
